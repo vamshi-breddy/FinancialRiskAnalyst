@@ -4,24 +4,92 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9b0c2ff7-525d-4cd1-a390-5530783f9784" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/FinancialRiskAnalyst.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
-    </list>
+    <list default="true" id="9b0c2ff7-525d-4cd1-a390-5530783f9784" name="Changes" comment="RAG architecture" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "vamshi-breddy"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/vamshi-breddy/FinancialRiskAnalyst.git",
+    "accountId": "23288be3-6c3a-485c-9a6f-060a69c9200e"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0031292413451358" />
+      <entry key="MS500" value="1.3517596582216114" />
+      <entry key="S2" value="2.185681153763153" />
+      <entry key="S5" value="2.608637643729881" />
+      <entry key="S10" value="2.791059086298038" />
+      <entry key="S30" value="2.9271491165650954" />
+      <entry key="S60" value="2.9632217798908185" />
+      <entry key="M2" value="2.9930034575197926" />
+      <entry key="M5" value="3.3981903945085663" />
+      <entry key="M10" value="6.352368822779765" />
+      <entry key="M15" value="11.17757540426187" />
+      <entry key="M30" value="24.67685433438838" />
+      <entry key="H1" value="39.628458767143066" />
+      <entry key="H2" value="51.186683290144394" />
+      <entry key="H4" value="58.462437877094295" />
+      <entry key="D1" value="65.47930216117749" />
+      <entry key="W1" value="66.78021687040521" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="5.2154538786676837E-135" />
+      <entry key="S5" value="1.936051224009345E-54" />
+      <entry key="S10" value="1.3914205776864684E-27" />
+      <entry key="S30" value="1.1163991026634975E-9" />
+      <entry key="S60" value="3.341606931387726E-5" />
+      <entry key="M2" value="0.005839608739217376" />
+      <entry key="M5" value="0.1476601990673743" />
+      <entry key="M10" value="0.4995090483656653" />
+      <entry key="M15" value="0.7761525970574694" />
+      <entry key="M30" value="1.231857375658233" />
+      <entry key="H1" value="1.565086077204085" />
+      <entry key="H2" value="1.7679430300914922" />
+      <entry key="H4" value="1.8800528980570665" />
+      <entry key="D1" value="1.979440065544781" />
+      <entry key="W1" value="1.99704860630788" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.948977332542335" />
+      <entry key="MS500" value="1.335937318139093" />
+      <entry key="S2" value="2.1789609319939087" />
+      <entry key="S5" value="2.605400068723672" />
+      <entry key="S10" value="2.789322362550314" />
+      <entry key="S30" value="2.9265409377357345" />
+      <entry key="S60" value="2.9629468115699225" />
+      <entry key="M2" value="2.9986507546302845" />
+      <entry key="M5" value="3.5454009141779292" />
+      <entry key="M10" value="6.8511457891541125" />
+      <entry key="M15" value="11.952938426832832" />
+      <entry key="M30" value="25.908022364657786" />
+      <entry key="H1" value="41.19306669379433" />
+      <entry key="H2" value="52.95433934137986" />
+      <entry key="H4" value="60.34233262033097" />
+      <entry key="D1" value="67.45871354172739" />
+      <entry key="W1" value="68.77726131762172" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 0
@@ -34,6 +102,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main (1).executor": "Run",
     "Python.main.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
@@ -54,8 +123,36 @@
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Vamshi Reddy\PycharmProjects\FinancialRiskAnalyst" />
     </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Vamshi Reddy\PycharmProjects\FinancialRiskAnalyst\financial_analyst" />
+    </key>
   </component>
-  <component name="RunManager">
+  <component name="RunManager" selected="Python.main (1)">
+    <configuration name="main (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="FinancialRiskAnalyst" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/financial_analyst" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/financial_analyst/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
     <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="FinancialRiskAnalyst" />
       <option name="ENV_FILES" value="" />
@@ -72,7 +169,7 @@
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="SCRIPT_NAME" value="C:\Users\Vamshi Reddy\PycharmProjects\FinancialRiskAnalyst\financial_analyst\main.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -83,6 +180,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.main (1)" />
         <item itemvalue="Python.main" />
       </list>
     </recent_temporary>
@@ -101,8 +199,33 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1781351929654</updated>
-      <workItem from="1781351930710" duration="893000" />
+      <workItem from="1781351930710" duration="5370000" />
     </task>
+    <task id="LOCAL-00001" summary="first commit">
+      <option name="closed" value="true" />
+      <created>1781352842267</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1781352842267</updated>
+    </task>
+    <task id="LOCAL-00002" summary="RAG architecture">
+      <option name="closed" value="true" />
+      <created>1781358117606</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1781358117606</updated>
+    </task>
+    <task id="LOCAL-00003" summary="RAG architecture">
+      <option name="closed" value="true" />
+      <created>1781358153453</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1781358153453</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -119,7 +242,13 @@
       </map>
     </option>
   </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="first commit" />
+    <MESSAGE value="RAG architecture" />
+    <option name="LAST_COMMIT_MESSAGE" value="RAG architecture" />
+  </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/FinancialRiskAnalyst$main.coverage" NAME="main Coverage Results" MODIFIED="1781352186151" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/FinancialRiskAnalyst$main__1_.coverage" NAME="main (1) Coverage Results" MODIFIED="1781356202443" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/financial_analyst" />
   </component>
 </project>
